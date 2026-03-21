@@ -53,7 +53,7 @@ Weight in course: 10%
 
 | Criteria | 4 - Exemplary | 3 - Proficient | 2 - Developing | 1 - Beginning |
 |---|---|---|---|---|
-| Prompt and context design quality | Prompts are structured, reusable, and evidence-based; context windows are managed intentionally. | Prompts and context are purposeful and generally effective. | Prompt/context use is ad hoc with uneven outcomes. | Little evidence of deliberate prompt/context engineering. |
+| Prompt and context design quality | Prompts, reusable context assets, and skill files are structured, reusable, and evidence-based; context windows are managed intentionally. | Prompts and context are purposeful and generally effective, with some reusable structure. | Prompt/context use is ad hoc with uneven outcomes and limited reuse. | Little evidence of deliberate prompt/context engineering. |
 | AI-assisted development discipline | Student critically reviews AI output, verifies behavior, and documents changes clearly. | Student uses AI responsibly with routine verification. | Limited verification of AI-generated code or weak traceability. | Overreliance on unverified AI output. |
 
 ### CLO5 - Apply and defend AI engineering best practices and ethics decisions
@@ -64,7 +64,7 @@ Weight in course: 16%
 |---|---|---|---|---|
 | Architecture and decision documentation | Decisions are clear, justified, and connected to requirements, risk, and constraints. | Documentation explains key technical decisions sufficiently. | Documentation exists but lacks depth or clear rationale. | Documentation is missing or not useful for review. |
 | Responsible AI and ethics posture | Risks, bias, privacy, and misuse considerations are identified with concrete mitigations. | Ethical considerations are addressed with practical safeguards. | Ethical discussion is present but superficial or unlinked to implementation. | Ethical considerations absent or unsupported. |
-| Agent governance (rules and skills) | Agent boundaries, escalation paths, and failure controls are explicit and tested. | Core agent rules and controls are defined and applied. | Rules are incomplete or weakly enforced. | Agent behavior has no defined governance controls. |
+| Agent governance (rules and skills) | Agent boundaries, escalation paths, failure controls, and skill-file governance are explicit and tested. | Core agent rules, controls, and skill-file expectations are defined and applied. | Rules or skill-file governance are incomplete or weakly enforced. | Agent behavior has no defined governance controls. |
 
 ### CLO6 - Design and implement AI-powered applications
 Associated competencies: CC5, CC9, CC12, CC20, CC22

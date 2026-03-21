@@ -57,10 +57,12 @@ Agents that can act: tools, APIs, and safeguards.
 
 ### Activities
 1. Define tool-calling interface for at least one external API.
-2. Use Tavily as a recommended starter example for web search tool integration.
-3. Add backend route handlers and tool wrappers.
-4. Implement validation and failure handling for tool responses.
-5. Document guardrails for safe tool usage.
+2. Introduce skill files (`SKILL.md`) as reusable instructions for common AI-assisted engineering tasks.
+3. Create and use one course skill, such as `.claude/skills/api-wrapper/SKILL.md` or `.claude/skills/commit/SKILL.md`.
+4. Use Tavily as a recommended starter example for web search tool integration.
+5. Add backend route handlers and tool wrappers.
+6. Implement validation and failure handling for tool responses.
+7. Document guardrails for safe tool usage.
 
 ### Project Milestone
 Agent can call at least one external API, such as Tavily search, and return structured results to UI.
@@ -69,6 +71,8 @@ Agent can call at least one external API, such as Tavily search, and return stru
 - Tool integration demo
 - Error-path test scenario
 - Decision log for safety and reliability
+- Skill file demo or screenshot
+- Short note explaining when the skill should be used
 
 ## Week 4 - Build Retrieval-Augmented Generation (RAG)
 ### Theme
@@ -102,7 +106,7 @@ Beyond chat: planning, routing, and intelligent workflows.
 
 ### Activities
 1. Implement workflow graph with LangGraph (or equivalent pattern).
-2. Define agent rules, role boundaries, and escalation logic.
+2. Design agent rules and skill files for boundaries, escalation, and role-specific behavior.
 3. Introduce multi-step planning or decision routing.
 4. Compare orchestration frameworks at a conceptual level.
 

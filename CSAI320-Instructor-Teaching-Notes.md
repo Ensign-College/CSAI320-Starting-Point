@@ -86,6 +86,8 @@ This guide is for instructors. It separates facilitation, coaching strategies, c
 - Model tool design using explicit input/output contracts.
 - Require students to show at least one negative test case.
 - Highlight integrity in handling uncertain or missing external data.
+- Show the difference between a one-time prompt and a reusable `SKILL.md` file.
+- Frame skill files as a way to standardize safe, repeatable AI-assisted workflows, not as magic automation.
 
 ## Week 4 - Retrieval and Context Quality
 
@@ -100,6 +102,7 @@ This guide is for instructors. It separates facilitation, coaching strategies, c
 - Require explicit boundaries for agent behavior and tool usage.
 - Evaluate traceability: can students explain why each step happened?
 - Reinforce respectful collaboration in pair programming and review.
+- Ask students to connect their Week 3 skill-file habits to formal agent governance in Week 5.
 
 ## Week 6 - Production Readiness
 

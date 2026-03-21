@@ -43,6 +43,7 @@ Each starter should include:
 - .github/workflows/ci.yml
 - docs/assignment.md (student instructions)
 - docs/rubric-map.md (criteria mapping)
+- optional `.claude/skills/` folder with one example `SKILL.md` for the week
 
 ## 5. Integration Test Design
 
@@ -81,6 +82,7 @@ TAVILY_MAX_RESULTS=5
 - validate that the returned data shape is normalized before UI use
 - validate fallback behavior when Tavily returns an error or no results
 - validate that the learner does not expose the API key to the client
+- include one sample skill file students can inspect and adapt for a repeated Week 3 workflow
 
 ### Testing Principles
 - Keep tests deterministic (mock external dependencies when possible).
