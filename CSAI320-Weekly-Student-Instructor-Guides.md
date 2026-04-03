@@ -271,6 +271,9 @@ Core concepts:
 - API contract: explicit input/output structure for reliable integrations.
 - Resilience patterns: handling timeout, invalid data, and provider failure.
 - Trust boundaries: validating data crossing external system boundaries.
+- Skill file: a reusable instruction file for a repeated AI-assisted workflow.
+- Reusable workflow instructions: documented steps the assistant can follow consistently.
+- Guardrail reuse: applying the same safety and verification rules across repeated tasks.
 
 Technical terms:
 - REST endpoint: URL-based interface for HTTP operations.
@@ -282,17 +285,20 @@ Technical terms:
 
 ### Your Weekly Guide
 - Implement at least one tool call to an external API.
+- Create one skill file for a repeated Week 3 workflow and test it at least once.
 - Add validation and fallback handling for API failure scenarios.
 - Connect tool results into UI and backend workflows.
 - Submit:
   - tool execution demo
   - error handling evidence
   - brief safety rationale
+  - brief reflection on what the skill saved you from repeating
 
 ### Instructor Facilitation
 - Model tool design using explicit input/output contracts.
 - Require students to show at least one negative test case.
 - Highlight integrity in handling uncertain or missing external data.
+- Show the difference between a one-time prompt and a reusable `SKILL.md` file.
 
 ## Week 4 - Retrieval and Context Quality
 
@@ -343,12 +349,14 @@ Technical terms:
 - Escalation path: fallback route when confidence or safety is low.
 
 ### Your Weekly Guide
+- In Week 3 you learned how to create and use a basic skill file. In Week 5 you will design skills as part of a larger agent system.
 - Implement workflow orchestration using LangGraph or similar framework.
 - Define agent rules, role boundaries, and escalation paths.
+- Revise an earlier skill or create a new one that includes boundaries, escalation conditions, and verification steps.
 - Add multi-step execution with observable state transitions.
 - Submit:
   - workflow diagram
-  - rules and skills specification
+  - rules and skill-file specification with boundaries and escalation paths
   - orchestration demo
 
 ### Instructor Facilitation

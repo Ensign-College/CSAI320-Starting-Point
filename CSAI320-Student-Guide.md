@@ -200,8 +200,15 @@ With memory, the app can respond in a more helpful way.
 - Fallback response
 - HTTP status code
 
+### What Is a Skill File?
+- A skill file is a reusable instruction file that helps your AI coding assistant follow a repeatable workflow.
+- Instead of rewriting the same long prompt many times, you can save the workflow once and reuse it when needed.
+- A common example path is `.claude/skills/commit/SKILL.md`.
+- In this course, skill files help you package repeated engineering tasks such as building an API wrapper, checking tool safety, or preparing a clean commit.
+
 ### Your Tasks
 - Implement at least one tool call to an external API.
+- Create one skill file for a repeated Week 3 workflow and test it at least once.
 - A recommended option is Tavily search as your first external tool.
 - Add validation and fallback handling for API failure scenarios.
 - Connect tool results into UI and backend workflows.
@@ -210,6 +217,7 @@ With memory, the app can respond in a more helpful way.
 - tool execution demo
 - error handling evidence
 - brief safety rationale
+- brief reflection on what the skill saved you from repeating
 
 ## Week 4 - Retrieval and Context Quality
 
@@ -254,8 +262,10 @@ With memory, the app can respond in a more helpful way.
 - Escalation path
 
 ### Your Tasks
+- In Week 3 you learned how to create and use a basic skill file. In Week 5 you will design skills as part of a larger agent system.
 - Implement workflow orchestration using LangGraph or similar framework.
 - Define agent rules, role boundaries, and escalation paths.
+- Revise your earlier skill or create a new one that includes boundaries, escalation conditions, and verification steps.
 - Add multi-step execution with observable state transitions.
 
 ### Submit
